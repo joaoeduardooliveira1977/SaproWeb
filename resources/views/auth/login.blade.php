@@ -130,10 +130,11 @@
         .logo-wrap { text-align: center; margin-bottom: 32px; }
 
         .logo-img {
-            width: 72px;
-            height: 72px;
+            max-width: 220px;
+            max-height: 72px;
+            width: auto;
+            height: auto;
             object-fit: contain;
-            border-radius: 14px;
             margin: 0 auto 14px;
             display: block;
         }
